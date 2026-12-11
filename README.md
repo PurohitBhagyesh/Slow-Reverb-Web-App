@@ -2,15 +2,27 @@
 
 A browser-based audio studio for creating aesthetic slowed + reverb and lo-fi versions of music.
 
-## 🔗 Links
+## Contents
+
+- [Links](#links)
+- [Features](#features)
+- [Supported audio](#supported-audio)
+- [Presets](#presets)
+- [Audio processing](#audio-processing)
+- [Privacy](#privacy)
+- [Run locally](#run-locally)
+- [Preview](#preview)
+- [Built with](#built-with)
+- [Try it](#try-it)
+- [Developer](#developer)
+
+## Links
 
 [🌐 **Open Live App**](https://slowreverb.netlify.app)
 
-[📥 **Download Source Code**](https://github.com/PurohitBhagyesh/SlowReverb/archive/refs/heads/main.zip)
+[📂 **Browse this repository**](https://github.com/PurohitBhagyesh/Slow-Reverb-Web-App)
 
-⸻
-
-✨ Features
+## Features
 
 * 🐌 Slow down audio
 * 🎚️ Pitch manipulation
@@ -25,7 +37,7 @@ A browser-based audio studio for creating aesthetic slowed + reverb and lo-fi ve
 * 💾 16-bit Stereo PCM WAV export
 * 🔒 100% client-side processing
 
-🎵 Supported Audio
+## Supported audio
 
 Input
 
@@ -42,7 +54,7 @@ WAV — 16-bit Stereo PCM
 
 The processed audio can be downloaded directly as a WAV file.
 
-🔮 Presets
+## Presets
 
 * 🌙 Classic Slowed
 * 🏎️ Midnight Drive
@@ -51,7 +63,7 @@ The processed audio can be downloaded directly as a WAV file.
 * ☕ Lo-Fi Chill
 * 📼 Chopped & Screwed
 
-🎛️ Audio Processing
+## Audio processing
 
 The app provides controls for:
 
@@ -62,15 +74,26 @@ The app provides controls for:
 * Low-pass filtering
 * 808 bass boost
 
-🔒 Privacy
+## Privacy
 
 Audio processing happens directly in the browser. Your audio does not need to be uploaded to a server for processing.
 
-## 📸 Preview
+## Run locally
+
+The app is a static HTML, CSS, and JavaScript site. From the repository root:
+
+```sh
+cd "Slow and reverb web app"
+python3 -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000). No package installation or server-side audio processing is required.
+
+## Preview
 
 ![Slow & Reverb Studio](preview.png)
 
-🛠️ Built With
+## Built with
 
 * HTML
 * CSS
@@ -78,7 +101,7 @@ Audio processing happens directly in the browser. Your audio does not need to be
 * Web Audio / DSP technologies
 * Netlify
 
-🚀 Try It
+## Try it
 
 No installation required.
 
@@ -88,7 +111,7 @@ Open the app in your browser:
 
 Upload your audio, adjust the effects, preview the result, and export the processed audio as WAV.
 
-👨‍💻 Developer
+## Developer
 
 Bhagyesh Purohit
 
